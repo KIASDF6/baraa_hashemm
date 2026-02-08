@@ -1,0 +1,1851 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head> 
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="مدرسة النجاة بنين في السالمية، الكويت - التعليم، التميز، والقيم الإسلامية." />
+<meta name="keywords" content="مدرسة النجاة، تعليم، الكويت، السالمية، بنين، الأنشطة، الأخبار، القيم الإسلامية">
+<meta name="author" content="مدرسة النجاة بنين – السالمية">
+<title>مدرسة النجاة بنين - السالمية</title>
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<style>
+/* CSS Reset & Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  line-height: 1.6;
+  color: #111827;
+  background-color: #F8F9FA;
+  direction: rtl;
+}
+
+/* Design System Variables */
+:root {
+  /* Colors */
+  --primary-700: #0D2A4D;
+  --primary-500: #1A5399;
+  --primary-100: #E8F0F8;
+  --accent-500: #D4AF37;
+  --neutral-900: #111827;
+  --neutral-600: #4B5563;
+  --neutral-200: #E5E7EB;
+  --neutral-100: #F3F4F6;
+  --surface: #FFFFFF;
+  --background: #F8F9FA;
+  --success: #10B981;
+  --warning: #F59E0B;
+  --error: #EF4444;
+  
+  /* Typography */
+  --font-heading: 'Amiri', serif;
+  --font-body: 'Tajawal', sans-serif;
+  
+  /* Spacing */
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-xxl: 64px;
+  --space-xxxl: 96px;
+  
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  
+  /* Shadows */
+  --shadow-card: 0 4px 12px rgba(13, 42, 77, 0.08);
+  --shadow-card-hover: 0 8px 24px rgba(13, 42, 77, 0.12);
+  --shadow-header: 0 2px 8px rgba(13, 42, 77, 0.1);
+  
+  /* Transitions */
+  --transition-smooth: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+/* Typography System */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--primary-700);
+  margin-bottom: var(--space-md);
+}
+
+h1 {
+  font-size: 3.25rem;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 2.5rem;
+  line-height: 1.3;
+}
+
+h3 {
+  font-size: 1.5rem;
+  line-height: 1.4;
+}
+
+h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--neutral-600);
+  margin-bottom: var(--space-md);
+}
+
+/* Layout Components */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+.section {
+  padding: var(--space-xxxl) 0;
+}
+
+.section-sm {
+  padding: var(--space-xxl) 0;
+}
+
+/* Modern Header */
+.header {
+  background: linear-gradient(110deg, var(--primary-700) 0%, var(--primary-500) 100%);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="rgba(255,255,255,0.03)"/><circle cx="75" cy="75" r="1" fill="rgba(255,255,255,0.03)"/><circle cx="50" cy="10" r="1" fill="rgba(255,255,255,0.02)"/><circle cx="10" cy="60" r="1" fill="rgba(255,255,255,0.02)"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+  opacity: 0.5;
+}
+
+.header-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: var(--space-xxxl) 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.logo {
+  width: 200px;
+  height: 200px;
+
+  background-image: url("images/background.jpeg");
+  background-size: cover;
+  background-position: center;
+
+  padding: 20px;
+  border-radius: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 12px 32px rgba(0,0,0,0.3);
+  transition: var(--transition-smooth);
+}
+
+.logo img {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+}
+
+
+
+.logo:hover {
+  transform: scale(1.05) rotate(2deg);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+}
+
+.header-title {
+  font-size: 3rem;
+  margin-bottom: var(--space-sm);
+  background: linear-gradient(45deg, #FFF8E7, #F5DEB3, #FAEBD7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: fadeInUp 1s ease-out;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.header-subtitle {
+  font-size: 1.75rem;
+  color: #F5DEB3;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+  opacity: 1;
+  text-align: center;
+  animation: fadeInUp 1s ease-out 0.2s both;
+}
+
+/* Modern Navigation */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: var(--surface);
+  box-shadow: var(--shadow-header);
+  backdrop-filter: blur(10px);
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-md) var(--space-lg);
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.nav-logo {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-700);
+  text-decoration: none;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: var(--space-xl);
+}
+
+.nav-link {
+  font-family: var(--font-body);
+  font-weight: 500;
+  color: var(--neutral-900);
+  text-decoration: none;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-sm);
+  transition: var(--transition-smooth);
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: var(--accent-500);
+  transition: all 300ms ease;
+  transform: translateX(-50%);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--primary-500);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--primary-700);
+  cursor: pointer;
+}
+
+/* Modern Cards */
+.card {
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  transition: var(--transition-smooth);
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: var(--transition-smooth);
+}
+
+.card:hover .card-image {
+  transform: scale(1.05);
+}
+
+.card-content {
+  padding: var(--space-lg);
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary-700);
+  margin-bottom: var(--space-sm);
+  line-height: 1.4;
+}
+
+.card-text {
+  color: var(--neutral-600);
+  line-height: 1.6;
+  margin-bottom: var(--space-md);
+}
+
+.card-link {
+  color: var(--primary-500);
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  transition: var(--transition-smooth);
+}
+
+.card-link:hover {
+  color: var(--accent-500);
+  transform: translateX(-4px);
+}
+
+.responsive-video {
+  width: 70%;
+  max-width: 400px;
+  height: auto;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+/* Grid System */
+.grid {
+  display: grid;
+  gap: var(--space-xl);
+}
+
+.grid-1 { grid-template-columns: 1fr; }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: var(--space-md) var(--space-xl);
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  min-height: 48px;
+}
+
+.btn-primary {
+  background: var(--primary-700);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--primary-500);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(13, 42, 77, 0.3);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--accent-500);
+  border: 2px solid var(--accent-500);
+}
+
+.btn-secondary:hover {
+  background: rgba(212, 175, 55, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Gallery Styles */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-xl);
+  margin-top: var(--space-xl);
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-smooth);
+}
+
+.gallery-item:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  transition: var(--transition-smooth);
+}
+
+/* صور قسم الأنشطة - تظهر كاملة وواضحة */
+#activities-section .gallery-item img {
+  object-fit: contain;
+  background-color: #f5f5f5;
+}
+
+/* صور معرض الصور - تظهر كاملة وواضحة */
+#gallery-section .gallery-item img {
+  object-fit: contain;
+  background-color: #f5f5f5;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(13, 42, 77, 0.95));
+  color: white;
+  padding: var(--space-lg);
+  transform: translateY(100%);
+  transition: var(--transition-smooth);
+  backdrop-filter: blur(4px);
+}
+
+.gallery-caption h4 {
+  color: white;
+  font-size: 1.1rem;
+  margin-bottom: var(--space-xs);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.gallery-caption p {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 0.9rem;
+  margin-bottom: 0;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.gallery-item:hover .gallery-caption {
+  transform: translateY(0);
+}
+
+/* Managers Section */
+.managers-section {
+  background: var(--surface);
+  padding: var(--space-xxxl) 0;
+  text-align: center;
+}
+
+.managers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--space-xxl);
+  margin-top: var(--space-xxl);
+}
+
+.manager-card {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-smooth);
+  text-align: center;
+}
+
+.manager-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.manager-avatar {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto var(--space-md);
+  border: 4px solid var(--accent-500);
+  transition: var(--transition-smooth);
+}
+
+.manager-card:hover .manager-avatar {
+  transform: scale(1.1);
+  box-shadow: 0 8px 24px rgba(212, 175, 55, 0.3);
+}
+
+.manager-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary-700);
+  margin-bottom: var(--space-sm);
+}
+
+/* News Section */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: var(--space-xl);
+  margin-top: var(--space-xl);
+}
+
+.page {
+  display: none;
+}
+
+.page:not(.hidden) {
+  display: block;
+}
+
+/* Enhanced Contact Section */
+#contact-section {
+  padding: var(--space-xxl);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  margin-top: var(--space-xl);
+}
+
+.contact-info {
+  background: var(--surface);
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.contact-map {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  padding: var(--space-md);
+}
+
+/* Enhanced Map Styles - New from Prayer Page */
+.map-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.map-container {
+  position: relative;
+  width: 100%;
+  height: 550px;
+  border: none;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  background: linear-gradient(135deg, var(--primary-100), var(--neutral-100));
+  padding: var(--space-sm);
+  border: 2px solid var(--neutral-200);
+  margin-bottom: var(--space-lg);
+  transition: var(--transition-normal);
+}
+
+.map-container:hover iframe {
+  transform: scale(1.02);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.map-container:hover {
+  border-color: var(--accent-500);
+}
+
+.map-overlay {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 10;
+}
+
+.school-info-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  border: 2px solid var(--accent-500);
+  min-width: 200px;
+  transition: var(--transition-normal);
+}
+
+.school-info-card:hover {
+  background: rgba(255, 255, 255, 1);
+  transform: scale(1.05);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.school-info-card h4 {
+  color: var(--primary-700);
+  font-size: 1rem;
+  margin-bottom: var(--space-xs);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.school-info-card p {
+  color: var(--neutral-600);
+  font-size: 0.875rem;
+  margin-bottom: var(--space-xs);
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.school-info-card i {
+  color: var(--accent-500);
+  width: 16px;
+  text-align: center;
+}
+
+/* Map Actions Buttons */
+.map-actions {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-lg);
+}
+
+.map-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-sm) var(--space-lg);
+  background: var(--primary-700);
+  color: white;
+  text-decoration: none;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--accent-500);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: var(--transition-bounce);
+  box-shadow: var(--shadow-card);
+  position: relative;
+  overflow: hidden;
+}
+
+.map-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.map-btn:hover::before {
+  left: 100%;
+}
+
+.map-btn:hover {
+  background: var(--primary-500);
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: var(--shadow-card-hover);
+  border-color: var(--accent-500);
+}
+
+.map-btn.secondary {
+  background: var(--accent-500);
+  color: white;
+  border-color: var(--primary-700);
+}
+
+.map-btn.secondary:hover {
+  background: var(--accent-600);
+  border-color: var(--primary-500);
+}
+
+.map-btn i {
+  font-size: 0.9rem;
+}
+
+/* School Details */
+.school-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+  background: var(--neutral-100);
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--neutral-200);
+}
+
+.detail-item {
+  background: var(--surface);
+  padding: var(--space-md);
+  border-radius: var(--radius-sm);
+  border-right: 4px solid var(--accent-500);
+  box-shadow: var(--shadow-card);
+}
+
+.detail-item h5 {
+  color: var(--primary-700);
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: var(--space-xs);
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.detail-item h5 i {
+  color: var(--accent-500);
+  width: 16px;
+  text-align: center;
+}
+
+.detail-item p {
+  color: var(--neutral-600);
+  font-size: 0.8rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Footer Styles */
+.footer {
+  background: var(--primary-700);
+  color: white;
+  padding: var(--space-xxl) 0 var(--space-lg);
+  margin-top: var(--space-xxxl);
+  position: relative;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="rgba(255,255,255,0.03)"/><circle cx="75" cy="75" r="1" fill="rgba(255,255,255,0.03)"/><circle cx="50" cy="10" r="1" fill="rgba(255,255,255,0.02)"/><circle cx="10" cy="60" r="1" fill="rgba(255,255,255,0.02)"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+  opacity: 0.3;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--space-xxl);
+  margin-bottom: var(--space-xxl);
+  position: relative;
+  z-index: 2;
+}
+
+.footer-section h3 {
+  color: var(--accent-500);
+  margin-bottom: var(--space-md);
+  font-size: 1.3rem;
+}
+
+.footer-section p,
+.footer-section a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  margin-bottom: var(--space-xs);
+  transition: var(--transition-smooth);
+  line-height: 1.6;
+}
+
+.footer-section a:hover {
+  color: var(--accent-500);
+  transform: translateX(-4px);
+}
+
+/* Social Media Section */
+.social-section {
+  position: relative;
+  z-index: 2;
+  padding: var(--space-xl) 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin: var(--space-xl) 0;
+  text-align: center;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-lg);
+  margin: var(--space-lg) 0;
+}
+
+.social-link {
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.05) 100%);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: var(--transition-smooth);
+  font-size: 1.2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.social-link::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--accent-500);
+  opacity: 0;
+  transition: var(--transition-smooth);
+  border-radius: 50%;
+}
+
+.social-link:hover::before {
+  opacity: 1;
+}
+
+.social-link:hover {
+  background: var(--accent-500);
+  transform: translateY(-4px) scale(1.1);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.5);
+  border-color: var(--accent-500);
+}
+
+.social-link i {
+  position: relative;
+  z-index: 2;
+  transition: var(--transition-smooth);
+}
+
+.social-link:hover i {
+  transform: scale(1.2);
+}
+
+/* Back to Top Button in Footer */
+.footer-back-to-top {
+  display: flex;
+  justify-content: center;
+  margin: var(--space-xl) 0 var(--space-lg);
+}
+
+.back-to-top-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-500) 0%, #F4D03F 100%);
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  box-shadow: 0 4px 20px rgba(212, 175, 55, 0.4);
+  transition: var(--transition-smooth);
+  position: relative;
+  overflow: hidden;
+}
+
+.back-to-top-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+  transition: left 0.6s ease;
+}
+
+.back-to-top-btn:hover::before {
+  left: 100%;
+}
+
+.back-to-top-btn:hover {
+  background: linear-gradient(135deg, var(--primary-700) 0%, var(--primary-500) 100%);
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 8px 30px rgba(13, 42, 77, 0.4);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: var(--space-lg);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.7);
+  position: relative;
+  z-index: 2;
+  font-size: 0.9rem;
+}
+
+.footer-bottom p {
+  margin-bottom: 0;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Utility Classes */
+.text-center { text-align: center; }
+.text-primary { color: var(--primary-700); }
+.text-accent { color: var(--accent-500); }
+.mb-0 { margin-bottom: 0; }
+.mb-sm { margin-bottom: var(--space-sm); }
+.mb-md { margin-bottom: var(--space-md); }
+.mb-lg { margin-bottom: var(--space-lg); }
+.mb-xl { margin-bottom: var(--space-xl); }
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .contact-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 var(--space-md);
+  }
+  
+  h1 { font-size: 2.5rem; }
+  h2 { font-size: 2rem; }
+  h3 { font-size: 1.25rem; }
+  
+  .header-title {
+    font-size: 2.25rem;
+  }
+  
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 100%;
+    height: 100vh;
+    background: var(--surface);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-xl);
+    transition: right 300ms ease;
+    z-index: 999;
+  }
+  
+  .nav-menu.active {
+    right: 0;
+  }
+  
+  .nav-toggle {
+    display: block;
+    z-index: 1001;
+  }
+  
+  .grid-2,
+  .grid-3 { 
+    grid-template-columns: 1fr; 
+  }
+  
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+  
+  .managers-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  
+  .social-link {
+    width: 48px;
+    height: 48px;
+    font-size: 1rem;
+  }
+  
+  .back-to-top-btn {
+    width: 48px;
+    height: 48px;
+    font-size: 1rem;
+  }
+
+  /* Mobile Responsive for Enhanced Map */
+  .map-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .map-btn {
+    width: 100%;
+    max-width: 280px;
+    justify-content: center;
+  }
+
+  .school-details {
+    grid-template-columns: 1fr;
+  }
+
+  .map-overlay {
+    position: static;
+    margin-bottom: var(--space-md);
+  }
+
+  .school-info-card {
+    width: 100%;
+    min-width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-content {
+    padding: var(--space-xxl) 0;
+  }
+
+  .logo {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .card-content {
+    padding: var(--space-md);
+  }
+  
+  .manager-card {
+    padding: var(--space-lg);
+  }
+}
+
+/* Print Styles */
+@media print {
+  .nav,
+  .back-to-top-btn,
+  .social-links {
+    display: none;
+  }
+  
+  .container {
+    max-width: none;
+    padding: 0;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- Modern Header -->
+<header class="header">
+  <div class="header-content">
+    <div class="logo">
+  <img src="images/alnajat logo.jpg" alt="شعار مدرسة النجاة">
+</div>
+
+    <h1 class="header-title">مدرسة النجاة بنين – السالمية</h1>
+    <p class="header-subtitle">التعليم • التميز • القيم الإسلامية</p>
+  </div>
+</header>
+
+<!-- Modern Navigation -->
+<nav class="nav">
+  <div class="nav-container">
+    <a href="#" class="nav-logo">مدرسة النجاة</a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#" class="nav-link active" onclick="showPage('home-page'); setActive(this)">
+        <i class="fas fa-home"></i> الصفحة الرئيسية
+      </a></li>
+      <li><a href="#" class="nav-link" onclick="showSection('activities-section'); setActive(this)">
+        <i class="fas fa-futbol"></i> الأنشطة
+      </a></li>
+      <li><a href="#" class="nav-link" onclick="showSection('gallery-section'); setActive(this)">
+        <i class="fas fa-camera"></i> معرض الصور
+      </a></li>
+      <li><a href="#" class="nav-link" onclick="showSection('news-section'); setActive(this)">
+        <i class="fas fa-newspaper"></i> الأخبار والفعاليات
+      </a></li>
+      <li><a href="#" class="nav-link" onclick="showSection('contact-section'); setActive(this)">
+        <i class="fas fa-phone"></i> اتصل بنا
+      </a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleNav()">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+</nav>
+
+<!-- Main Content -->
+<main class="container">
+  <!-- Home Page -->
+  <div id="home-page" class="page">
+    
+    <!-- About Section -->
+    <section class="section fade-in-up" id="about">
+      <h2>عن المدرسة</h2>
+      <p>مدرسة النجاة بنين هي مؤسسة تعليمية رائدة في الكويت، تقدم برامج تعليمية متكاملة للمرحلتين المتوسطة والثانوية، وتركز على الجمع بين التعليم الأكاديمي وغرس القيم الإسلامية.</p>
+      <div class="grid grid-3" style="margin-top: var(--space-xl);">
+        <div class="card">
+          <div class="card-content">
+            <h3 class="card-title">
+              <i class="fas fa-graduation-cap" style="color: var(--accent-500); margin-left: var(--space-sm);"></i>
+              التفوق الأكاديمي
+            </h3>
+            <p class="card-text">تحقيق التفوق الأكاديمي والتميز السلوكي من خلال برامج تعليمية متطورة</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-content">
+            <h3 class="card-title">
+              <i class="fas fa-users" style="color: var(--accent-500); margin-left: var(--space-sm);"></i>
+              التنمية الشاملة
+            </h3>
+            <p class="card-text">تنمية مهارات الطلاب الفكرية والاجتماعية في بيئة تعليمية محفزة</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-content">
+            <h3 class="card-title">
+              <i class="fas fa-heart" style="color: var(--accent-500); margin-left: var(--space-sm);"></i>
+              القيم الإسلامية
+            </h3>
+            <p class="card-text">تعزيز الانتماء الوطني والقيمي وفقاً للمبادئ الإسلامية الأصيلة</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlight Images -->
+    <section class="section-sm fade-in-up" id="highlight-images">
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="images/positvity for alnajat.png" alt="الصورة الأولى">
+          <div class="gallery-caption">
+            <h4>البيئة التعليمية الإيجابية</h4>
+            <p>بناء بيئة تعليمية محفزة ومحبة</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/positvity for alnajat2.png" alt="الصورة الثانية">
+          <div class="gallery-caption">
+            <h4>الأنشطة المتنوعة</h4>
+            <p>أنشطة شاملة لتنمية شخصية الطلاب</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/positvity for alnajat3.png" alt="الصورة الثالثة">
+          <div class="gallery-caption">
+            <h4>التعليم المتميز</h4>
+            <p>برامج تعليمية عالية الجودة</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Managers Section -->
+    <section class="managers-section fade-in-up" id="managers-section">
+      <h2>مدرائنا المتميزون</h2>
+      <p style="color: var(--neutral-600); margin-bottom: var(--space-xl);">
+        فريق إداري متميز يهدف إلى تقديم أفضل الخدمات التعليمية
+      </p>
+      <div class="managers-grid">
+        <div class="manager-card">
+          <img src="images\Sheirf2.jpg" alt="شريف فتح الله" class="manager-avatar" onclick="showImageArticle(0)">
+          <h3 class="manager-name">أ شريف فتح الله</h3>
+          <p style="color: var(--neutral-600);">مدير مساعد</p>
+        </div>
+        <div class="manager-card">
+          <img src="images\Ali bahar.jpg" alt="يحيى علي البحر" class="manager-avatar" onclick="showImageArticle(1)">
+          <h3 class="manager-name">أ يحيى علي البحر</h3>
+          <p style="color: var(--neutral-600);">مدير مساعد</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section class="section fade-in-up" id="activities-section">
+      <h2>الأنشطة المدرسية</h2>
+      <p style="color: var(--neutral-600); margin-bottom: var(--space-xl);">
+        أنشطة متنوعة تهدف إلى تنمية شخصية الطلاب وشخصيتهم
+      </p>
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="images/student.jpeg" alt="تكريم الطلاب" onclick="showImageArticle(0)">
+          <div class="gallery-caption">
+            <h4>تكريم الطلاب المتميزين</h4>
+            <p>احتفال بإنجازات الطلاب الحاصلين على الدرجة النهائية</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/sport 3 .png" alt="مخيم الصف السادس" onclick="showImageArticle(1)">
+          <div class="gallery-caption">
+            <h4>مخيم الصف السادس</h4>
+            <p>أنشطة ترفيهية وتعليمية للطلاب</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/manger.jpeg" alt="مشاركة الإدارة" onclick="showImageArticle(2)">
+          <div class="gallery-caption">
+            <h4>مشاركة الإدارة</h4>
+            <p>تفاعل الإدارة المباشر مع الطلاب</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/antkabt 3.jpeg" alt="الانتخابات" onclick="showImageArticle(3)">
+          <div class="gallery-caption">
+            <h4>انتخابات مجلس الطلاب</h4>
+            <p>الانتخابات الطلابية لعام 2025-2026</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/IMG_7876.jpeg" alt="الطابور الصباحي" onclick="showImageArticle(4)">
+          <div class="gallery-caption">
+            <h4>نشاطات الطابور الصباحي</h4>
+            <p>قصيدة من ابداع أ.اسماعيل حجازي معلم مادة العلوم</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/quran.jpeg" alt="حلقات القرآن" onclick="showImageArticle(5)">
+          <div class="gallery-caption">
+            <h4>حلقات القرآن الكريم</h4>
+            <p>تعليم وتلاوة القرآن الكريم</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section fade-in-up" id="gallery-section">
+      <h2>معرض الصور</h2>
+      <p style="color: var(--neutral-600); margin-bottom: var(--space-xl);">
+        صور من الفعاليات والأنشطة المختلفة في المدرسة
+      </p>
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="images/trip.jpeg" alt="رحلة مدرسية" onclick="showImageArticle(6)">
+          <div class="gallery-caption">
+            <h4>رحلة مدرسية</h4>
+            <p>رحلات تعليمية وترفيهية للطلاب</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/quran4.jpeg" alt="حلقات القرآن" onclick="showImageArticle(7)">
+          <div class="gallery-caption">
+            <h4>حلقات القرآن الكريم</h4>
+            <p>جلسات تحفيظ وتلاوة القرآن</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/IMG_7875.jpeg" alt="نشاط كرة القدم" onclick="showImageArticle(8)">
+          <div class="gallery-caption">
+            <h4>نشاط كرة القدم</h4>
+            <p>الأنشطة الرياضية والصحية</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/IMG_7872.jpeg" alt="يوم المعلم" onclick="showImageArticle(9)">
+          <div class="gallery-caption">
+            <h4>يوم المعلم</h4>
+            <p>احتفالية تكريمية للمعلمين</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/IMG_7869.jpeg" alt="الصلاة في المدرسة" onclick="showImageArticle(10)">
+          <div class="gallery-caption">
+            <h4>الصلاة في المدرسة</h4>
+            <p>تعزيز القيم الدينية</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/IMG_7873.PNG" alt="أوائل مدرسة النجاة متوسط بنين السالمية" onclick="showImageArticle(11)">
+          <div class="gallery-caption">
+            <h4>حصول أوائل مدرسة النجاة متوسط بنين السالمية على المركز الأول</h4>
+            <p>حصول على المركز الأول في مسابقة الذكاء لمدارس النجاة</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="section fade-in-up" id="news-section">
+      <h2>الأخبار والفعاليات</h2>
+      <div class="news-grid">
+        <div class="card" onclick="window.location.href='prayer.html'" style="cursor: pointer;">
+          <img src="images/IMG_5376.PNG" alt="الالتزام بالصلاة" class="card-image" onclick="window.location.href='prayer.html'">
+          <div class="card-content">
+            <h3 class="card-title">الالتزام بالصلاة في مدرسة النجاة</h3>
+            <p class="card-text">حرصت المدرسة على تعزيز الالتزام بالصلاة بين الطلاب من خلال برامج تربوية متخصصة تهدف إلى ترسيخ القيم الإسلامية</p>
+            <div style="display: flex; align-items: center; gap: var(--space-sm); color: var(--neutral-600); font-size: 0.9rem;">
+              <i class="fas fa-calendar-alt"></i>
+              <span>19 أكتوبر 2025</span>
+            </div>
+            <a href="prayer.html" class="card-link">
+              <i class="fas fa-arrow-left"></i>
+              اقرأ المزيد
+            </a>
+          </div>
+        </div>
+
+        <!-- كارت مسابقة Roboteix -->
+        <div class="card" onclick="window.location.href='roboteix.html'" style="cursor: pointer;">
+          <img src="images/roboteix logo.png" alt="مسابقة Robotex" class="card-image" onclick="window.location.href='roboteix.html'" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzUwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZThmMGY4Ii8+PHRleHQgeD0iNTAlIiB5PSI0NSUiIGZvbnQtZmFtaWx5PSJUYWphd2FsLCBBcmlhbCIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzBkMmE0ZCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+kliBSb2JvdGVpeDwvdGV4dD48dGV4dCB4PSI1MCUiIHk9IjYwJSIgZm9udC1mYW1pbHk9IlRhamF3YWwsIEFyaWFsIiBmb250LXNpemU9IjE0IiBmaWxsPSIjNjY2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7Ytti5INi12YjYsdipINin2YTZhdiz2KfYqNmC2Kk8L3RleHQ+PC9zdmc+'">
+          <div class="card-content">
+            <h3 class="card-title">
+              <i class="fas fa-robot" style="color: #06B6D4; margin-left: var(--space-xs);"></i>
+              مسابقة Robotex - الجامعة الأمريكية
+            </h3>
+            <p class="card-text">مشاركة طلاب مدرسة النجاة في مسابقة Robotex للروبوتات المقامة في الجامعة الأمريكية في الشرق الأوسط</p>
+            <div style="display: flex; align-items: center; gap: var(--space-sm); color: var(--neutral-600); font-size: 0.9rem; margin-bottom: var(--space-sm);">
+              <i class="fas fa-calendar-alt"></i>
+              <span>2025</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: var(--space-sm); color: var(--neutral-600); font-size: 0.85rem; margin-bottom: var(--space-md);">
+              <i class="fas fa-users" style="color: var(--accent-500);"></i>
+              <span>أمير مجد العمري - براء محمد هاشم</span>
+            </div>
+            <a href="roboteix.html" class="card-link">
+              <i class="fas fa-arrow-left"></i>
+              اقرأ المزيد
+            </a>
+          </div>
+        </div>
+
+        <!-- كارت جائزة الكويت لتكنولوجيا التعليم -->
+        <div class="card" onclick="window.location.href='kuwait-edtech.html'" style="cursor: pointer;">
+          <img src="images/kuwait_edtech_logo.jpeg" alt="جائزة الكويت لتكنولوجيا التعليم" class="card-image" onclick="window.location.href='kuwait-edtech.html'" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzUwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImdyYWQiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPjxzdG9wIG9mZnNldD0iMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiM3QzNBRUQ7c3RvcC1vcGFjaXR5OjAuMSIgLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiM0RjQ2RTU7c3RvcC1vcGFjaXR5OjAuMSIgLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ1cmwoI2dyYWQpIi8+PHRleHQgeD0iNTAlIiB5PSIzNSUiIGZvbnQtZmFtaWx5PSJUYWphd2FsLCBBcmlhbCIgZm9udC1zaXplPSI0MCIgZmlsbD0iI0Q0QUYzNyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+8J+PhTwvdGV4dD48dGV4dCB4PSI1MCUiIHk9IjU1JSIgZm9udC1mYW1pbHk9IlRhamF3YWwsIEFyaWFsIiBmb250LXNpemU9IjE2IiBmaWxsPSIjMGQyYTRkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7YrNin2KbYstipINin2YTZg9mI2YrYqiDZhNiq2YPZhtmI2YTZiNis2YrYpyDYp9mE2KrYudmE2YrZhTwvdGV4dD48dGV4dCB4PSI1MCUiIHk9IjcwJSIgZm9udC1mYW1pbHk9IlRhamF3YWwsIEFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjN0MzQUVEIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj7YrNin2KbYstipINin2YTYtNmK2K4g2LnYqNiv2KfZhNmE2Ycg2KfZhNmF2KjYp9ix2YM8L3RleHQ+PC9zdmc+'">
+          <div class="card-content">
+            <h3 class="card-title">
+              <i class="fas fa-award" style="color: #7C3AED; margin-left: var(--space-xs);"></i>
+              جائزة الكويت لتكنولوجيا التعليم
+            </h3>
+            <p class="card-text">مشاركة طلاب مدرسة النجاة السالمية المتوسطة في مؤتمر ومعرض وجائزة الكويت لتكنولوجيا التعليم - جائزة الشيخ عبدالله المبارك الصباح</p>
+            <div style="display: flex; align-items: center; gap: var(--space-sm); color: var(--neutral-600); font-size: 0.9rem; margin-bottom: var(--space-sm);">
+              <i class="fas fa-calendar-alt"></i>
+              <span>2026</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: var(--space-sm); color: var(--neutral-600); font-size: 0.85rem; margin-bottom: var(--space-sm);">
+              <i class="fas fa-map-marker-alt" style="color: var(--accent-500);"></i>
+              <span>المركز العلمي - السالمية</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: var(--space-sm); color: var(--neutral-600); font-size: 0.85rem; margin-bottom: var(--space-md);">
+              <i class="fas fa-users" style="color: var(--accent-500);"></i>
+              <span>أمير مجد العمري - براء محمد هاشم - وآخرون</span>
+            </div>
+            <a href="kuwait-edtech.html" class="card-link">
+              <i class="fas fa-arrow-left"></i>
+              اقرأ المزيد
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+    <!-- Enhanced Contact Section with Advanced Map -->
+    <section class="section fade-in-up" id="contact-section">
+      <h2>اتصل بنا</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3 class="text-primary mb-lg">معلومات التواصل</h3>
+          
+          <div style="margin-bottom: var(--space-lg);">
+            <h4 class="text-accent mb-sm">
+              <i class="fas fa-map-marker-alt" style="margin-left: var(--space-sm);"></i>
+              العنوان
+            </h4>
+            <p>قطعة 10، شارع المغيرة بن شعبة، السالمية، الكويت</p>
+          </div>
+          
+          <div style="margin-bottom: var(--space-lg);">
+            <h4 class="text-accent mb-sm">
+              <i class="fas fa-phone" style="margin-left: var(--space-sm);"></i>
+              الهاتف
+            </h4>
+            <p style="color: var(--primary-500);">
+              <a href="tel:+96525619812" style="direction: ltr; unicode-bidi: embed; color: var(--primary-500);">
+                +965 25619812
+              </a>
+            </p>
+            <p style="color: var(--primary-500);">
+              <a href="tel:+96525619814" style="direction: ltr; unicode-bidi: embed; color: var(--primary-500);">
+                +965 25619814
+              </a>
+            </p>
+          </div>
+
+          <div style="margin-bottom: var(--space-lg);">
+            <h4 class="text-accent mb-sm">
+              <i class="fas fa-envelope" style="margin-left: var(--space-sm);"></i>
+              البريد الإلكتروني
+            </h4>
+            <p>
+              <a href="/cdn-cgi/l/email-protection#89e0e7efe6c9e8e5e7e8e3e8fda4faeae1e6e6e5a7ecedfca7e2fe" style="color: var(--primary-500);">
+                <span class="__cf_email__" data-cfemail="147d7a727b5475787a757e75603967777c7b7b783a7170613a7f63">[email&#160;protected]</span>
+              </a>
+            </p>
+          </div>
+
+          <div>
+            <h4 class="text-accent mb-sm">
+              <i class="fas fa-clock" style="margin-left: var(--space-sm);"></i>
+              ساعات العمل
+            </h4>
+            <p>الأحد - الخميس: 7:30 ص - 1:30 م</p>
+            <p>الجمعة - السبت: مغلق</p>
+          </div>
+        </div>
+        
+        <!-- Enhanced Map Section -->
+        <div class="contact-map">
+          <div class="map-wrapper">
+            <div class="map-container">
+              <!-- Enhanced Map with School Info -->
+        <iframe
+  src="https://maps.google.com/maps?q=29.3402,48.0773&t=&z=18&ie=UTF8&iwloc=&output=embed"
+  width="100%"
+  height="400"
+  style="border:0;"
+  allowfullscreen=""
+  loading="lazy">
+</iframe></iframe>
+              <!-- School Info Overlay on Map -->
+              <div class="map-overlay">
+                <div class="school-info-card">
+                  <h4><i class="fas fa-school"></i> مدرسة النجاة بنين</h4>
+                  <p><i class="fas fa-map-marker-alt"></i> السالمية، الكويت</p>
+                  <p><i class="fas fa-phone"></i> +965 25619812</p>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Interactive Map Buttons -->
+            <div class="map-actions">
+              <a href="https://maps.app.goo.gl/jbPo133HVbZx2iP86" target="_blank" class="map-btn">
+                <i class="fas fa-external-link-alt"></i> فتح في Google Maps
+              </a>
+              <a href="https://www.google.com/maps/dir//%D9%85%D8%AF%D8%B1%D8%B3%D8%A9+%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%A9+%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%8A%D8%A9+%D8%A8%D9%86%D9%8A%D9%86+%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%85%D9%8A%D8%A9%D8%8C+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%A7%D9%84%D9%85%D8%BA%D9%8A%D8%B1%D8%A9+%D8%A8%D9%86+%D8%B4%D8%B9%D8%A8%D8%A9%D8%8C+%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%85%D9%8A%D8%A9%E2%80%AD/@29.34765,48.1211777,11697m/data=!3m1!1e3!4m18!1m8!3m7!1s0x3fcf9df3ac7868f3:0x3f2785642ced2a5f!2z2YXYr9ix2LPYqSDYp9mE2YbYrNin2Kkg2KfZhNir2KfZhtmI2YrYqSDYqNmG2YrZhiDYp9mE2LPYp9mE2YXZitip!8m2!3d29.3284392!4d48.0731041!15sCijZhdiv2LHYs9mHINin2YTZhtis2KfZhyDYp9mE2LPYp9mE2YXZitmHkgERZWxlbWVudGFyeV9zY2hvb2zgAQA!16s%2Fg%2F1tg_k3hk!4m8!1m0!1m5!1m1!1s0x3fcf9df3ac7868f3:0x3f2785642ced2a5f!2m2!1d48.0731041!2d29.3284392!3e2?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoKLDEwMDc5MjA3M0gBUAM%3D" target="_blank" class="map-btn secondary">
+                <i class="fas fa-directions"></i> الاتجاهات
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- School Details -->
+      <div class="school-details">
+        <div class="detail-item">
+          <h5><i class="fas fa-clock"></i> ساعات العمل</h5>
+          <p>الأحد - الخميس: 7:30 ص - 1:30 م</p>
+        </div>
+        <div class="detail-item">
+          <h5><i class="fas fa-graduation-cap"></i> المراحل التعليمية</h5>
+          <p>المرحلة الابتدائية المتوسطة والثانوية</p>
+        </div>
+        <div class="detail-item">
+          <h5><i class="fas fa-crosshairs"></i> الإحداثيات</h5>
+          <p>29.330214°N, 48.071950°E</p>
+        </div>
+      </div>
+    </section>
+
+<!-- Modern Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>مدرسة النجاة بنين</h3>
+        <p>مؤسسة تعليمية رائدة تهدف إلى تقديم تعليم متميز يجمع بين الأكاديميات والقيم الإسلامية الأصيلة.</p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>روابط سريعة</h3>
+        <p><a href="#about">عن المدرسة</a></p>
+        <p><a href="#activities-section">الأنشطة</a></p>
+        <p><a href="#gallery-section">معرض الصور</a></p>
+        <p><a href="#news-section">الأخبار</a></p>
+        <p><a href="#contact-section">اتصل بنا</a></p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>معلومات التواصل</h3>
+        <p>
+          <i class="fas fa-map-marker-alt" style="margin-left: var(--space-xs);"></i>
+          السالمية، الكويت
+        </p>
+        <p>
+          <i class="fas fa-phone" style="margin-left: var(--space-xs);"></i>
+          +965 25619812
+        </p>
+        <p>
+          <i class="fas fa-envelope" style="margin-left: var(--space-xs);"></i>
+          <a href="/cdn-cgi/l/email-protection#0d64636b624d6c61636c676c79207e6e656262612368697823667a"><span class="__cf_email__" data-cfemail="5c35323a331c3d30323d363d28712f3f343333307239382972372b">[email&#160;protected]</span></a>
+        </p>
+      </div>
+      
+      <div class="footer-section">
+        <h3>ساعات العمل</h3>
+        <p>الأحد - الخميس</p>
+        <p>7:30 ص - 1:30 م</p>
+        <p style="color: var(--neutral-400); margin-top: var(--space-md);">الجمعة - السبت: مغلق</p>
+      </div>
+    </div>
+    
+    <!-- Social Media Links Section -->
+    <div class="social-section">
+      <h3 style="color: var(--accent-500); text-align: center; margin-bottom: var(--space-lg);">تابعونا على وسائل التواصل</h3>
+      <div class="social-links">
+        <a href="https://www.facebook.com/profile.php?id=100090746634577&locale=ar_AR" target="_blank" class="social-link" title="فيسبوك">
+          <i class="fab fa-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com/alnajat_mbps" target="_blank" class="social-link" title="إنستغرام">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://t.me/elnajatintermedaitBS" target="_blank" class="social-link" title="تيليجرام">
+          <i class="fab fa-telegram"></i>
+        </a>
+      </div>
+      
+      <!-- Back to Top Button -->
+      <div class="footer-back-to-top">
+        <button class="back-to-top-btn" onclick="scrollToTop()" title="العودة للأعلى">
+          <i class="fas fa-arrow-up"></i>
+        </button>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2025 مدرسة النجاة بنين – السالمية | عمل الطالب: براء محمد أحمد هاشم | جميع الحقوق محفوظة</p>
+    </div>
+  </div>
+</footer>
+
+<!-- JavaScript -->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+// Enhanced JavaScript with Map Integration
+document.addEventListener('DOMContentLoaded', function() {
+  // Enhanced School Configuration
+  const SCHOOL_CONFIG = {
+    name: "مدرسة النجاة بنين - السالمية",
+    coordinates: {
+      lat: 29.328481691251074,
+      lng: 48.073140680670704
+    },
+    address: "قطعة 10، شارع المغيرة بن شعبة، السالمية، الكويت",
+    phone: "+965 25619812",
+    hours: "الأحد - الخميس: 7:30 ص - 1:30 م"
+  };
+
+  // Create Enhanced Map URL
+  function createEnhancedMapUrl() {
+    const { lat, lng } = SCHOOL_CONFIG.coordinates;
+    return `https://maps.google.com/maps?q=${lat},${lng}&t=&z=18&ie=UTF8&iwloc=&output=embed`;
+  }
+
+  // Apply Enhanced Map to all map containers
+  document.querySelectorAll('.map-container iframe').forEach(mapIframe => {
+    mapIframe.src = createEnhancedMapUrl();
+  });
+
+  console.log('تم تطبيق الخريطة المحسنة:', SCHOOL_CONFIG);
+  console.log('رابط الخريطة:', createEnhancedMapUrl());
+
+  // Intersection Observer for fade-in animations
+  const faders = document.querySelectorAll('.fade-in-up');
+  const appear = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.2 });
+
+  faders.forEach(fade => {
+    fade.style.opacity = '0';
+    fade.style.transform = 'translateY(30px)';
+    fade.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+    appear.observe(fade);
+  });
+});
+
+// Navigation functionality
+function showPage(id) {
+  // Hide all pages first
+  document.querySelectorAll('.page').forEach(p => {
+    p.classList.add('hidden');
+    p.style.display = 'none';
+  });
+  
+  // Show the target page
+  const targetPage = document.getElementById(id);
+  if (targetPage) {
+    targetPage.classList.remove('hidden');
+    targetPage.style.display = 'block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  
+  // Only close nav if we're not on the main page
+  if (id !== 'home-page') {
+    closeNav();
+  }
+}
+
+function showSection(sectionId) {
+  // Don't call showPage('home-page') - just scroll to the section on current page
+  const section = document.getElementById(sectionId);
+  if(section) {
+    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  closeNav();
+}
+
+function setActive(link) {
+  document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+  link.classList.add('active');
+}
+
+function toggleNav() {
+  const navMenu = document.getElementById('navMenu');
+  navMenu.classList.toggle('active');
+}
+
+// Close nav when clicking outside
+document.addEventListener('click', function(event) {
+  const navMenu = document.getElementById('navMenu');
+  const navToggle = document.querySelector('.nav-toggle');
+  
+  // Only close nav if clicking outside nav menu and not on nav toggle
+  if (!navMenu.contains(event.target) && !navToggle.contains(event.target)) {
+    // Don't close nav if clicking on card links or article content
+    if (!event.target.closest('.card') && !event.target.closest('.page')) {
+      closeNav();
+    }
+  }
+});
+
+function closeNav() {
+  const navMenu = document.getElementById('navMenu');
+  navMenu.classList.remove('active');
+}
+
+// Back to top functionality
+function scrollToTop() {
+  const startPosition = window.pageYOffset;
+  const startTime = performance.now();
+  const duration = 800;
+  
+  function animateScroll(currentTime) {
+    const timeElapsed = currentTime - startTime;
+    const progress = Math.min(timeElapsed / duration, 1);
+    
+    // Easing function (ease-out)
+    const easeOutCubic = 1 - Math.pow(1 - progress, 3);
+    
+    window.scrollTo(0, startPosition * (1 - easeOutCubic));
+    
+    if (progress < 1) {
+      requestAnimationFrame(animateScroll);
+    }
+  }
+  
+  requestAnimationFrame(animateScroll);
+}
+
+// Show/hide back to top button based on scroll position
+window.addEventListener('scroll', () => {
+  const backToTopBtn = document.querySelector('.back-to-top-btn');
+  if (window.scrollY > 300) {
+    backToTopBtn.style.opacity = '1';
+    backToTopBtn.style.transform = 'translateY(0) scale(1)';
+    backToTopBtn.style.pointerEvents = 'auto';
+  } else {
+    backToTopBtn.style.opacity = '0.7';
+    backToTopBtn.style.transform = 'translateY(10px) scale(0.95)';
+    backToTopBtn.style.pointerEvents = 'auto';
+  }
+});
+
+// Enhanced Map Interactions
+document.addEventListener('DOMContentLoaded', function() {
+  // Enhanced button interactions for map actions
+  document.querySelectorAll('.map-btn').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      // Create ripple effect
+      const ripple = document.createElement('span');
+      const rect = this.getBoundingClientRect();
+      const size = Math.max(rect.width, rect.height);
+      const x = e.clientX - rect.left - size / 2;
+      const y = e.clientY - rect.top - size / 2;
+      
+      ripple.style.cssText = `
+        position: absolute;
+        width: ${size}px;
+        height: ${size}px;
+        left: ${x}px;
+        top: ${y}px;
+        background: rgba(255, 255, 255, 0.3);
+        border-radius: 50%;
+        transform: scale(0);
+        animation: ripple 0.6s linear;
+        pointer-events: none;
+      `;
+      
+      this.appendChild(ripple);
+      
+      setTimeout(() => {
+        ripple.remove();
+      }, 600);
+    });
+  });
+
+  // Add ripple animation CSS
+  const style = document.createElement('style');
+  style.textContent = `
+    @keyframes ripple {
+      to {
+        transform: scale(2);
+        opacity: 0;
+      }
+    }
+  `;
+  document.head.appendChild(style);
+});
+
+// Image articles data - Original content
+const imageArticles = [
+  {title:"تهنئة الطلاب الحاصلين علي الدرجه النهائيه", text:"واصل الاجتهاد، فالنجاح ينتظرك!", gallery:["images/student 2.jpg","images/student 3.jpg"]},
+  {title:"الحفاظ علي الانشطه الرياضيه ", text:"حافظ على صلاتك فهي رابطك المباشر مع الله، وراحة قلبك وطمأنينة لنفسك. ", gallery:["images/sport.png","images/pray in sport.png"]},
+  {title:"مشاركه مساعد المدير :أ|شريف فتح الله ", text:"مشاركه مع الطلاب والاجتماع معاهم واجتماع مع المعلمين ", gallery:["images/manger 3.png","images/manger 2.png"]},
+  {title:"الانتخابات لمجلس الطلاب  لعام 2025-2026", text:"مشاركه الطلاب في الانتخابات لي رتب :رئيس مجلس الطلاب |نائب رئيس مجلس الطلاب |عضو ف مجلس الطلاب", gallery:["images/alnajat antkabt2.jpg","images/alnajat antkabt.jpg"]},
+  {title:"الطابور الصباحي ", text:"تهتم مدرسه النجاه بتنوع النشاطات في الطابور الصباحي مثل :القران الكريم|الاحدايث الشريفه|الدعاء|انشوده..اللخ", gallery:["images/ma3.png","images/ma2.png"]},
+  {title:"حلقات القران الكريم  ", text:" في حلقات القران الكريم بمدرسه النجاه يلتقي الطلاب بالمعليمن ليحفظو كلام الله ويزداد حبهم للقران وهدايته في حياتهم اليومية", gallery:["images/quran 2.png","images/qurran 3.png"]},
+];
+
+function showImageArticle(index) {
+  const article = imageArticles[index];
+  if (!article) return;
+  
+  document.getElementById("image-article-title").textContent = article.title;
+  document.getElementById("image-article-text").textContent = article.text;
+  
+  const galleryContainer = document.getElementById("image-article-gallery");
+  galleryContainer.innerHTML = "";
+  
+  article.gallery.forEach(src => {
+    const galleryItem = document.createElement("div");
+    galleryItem.className = "gallery-item";
+    galleryItem.innerHTML = `
+      <img src="${src}" alt="صورة إضافية" onerror="this.parentElement.style.display='none'">
+      <div class="gallery-caption">
+        <h4>${article.title}</h4>
+        <p>معرض صور إضافي</p>
+      </div>
+    `;
+    galleryContainer.appendChild(galleryItem);
+  });
+  
+  showPage("image-article");
+}
+
+// Keyboard navigation
+document.addEventListener('keydown', function(event) {
+  if (event.key === 'Escape') {
+    closeNav();
+  }
+});
+
+// Add loading animation
+window.addEventListener('load', function() {
+  document.body.style.opacity = '0';
+  document.body.style.transition = 'opacity 0.5s ease';
+  setTimeout(() => {
+    document.body.style.opacity = '1';
+  }, 100);
+});
+
+// Smooth scroll for footer links (excluding article navigation)
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    }
+  });
+});
+</script>
+
+</body>
